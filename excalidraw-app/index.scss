@@ -67,6 +67,20 @@
     }
   }
 
+  // On a narrow tablet the toolbar needs the room: the word goes first, then
+  // the mark. The menu has the same link.
+  &:not(.excalidraw--mobile) .solvey-home {
+    @media (max-width: 800px) {
+      span {
+        display: none;
+      }
+    }
+
+    @media (max-width: 699px) {
+      display: none;
+    }
+  }
+
   .solvey-wordmark {
     display: flex;
     align-items: center;
