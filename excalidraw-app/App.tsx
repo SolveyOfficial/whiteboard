@@ -349,6 +349,16 @@ const WhiteboardWrapper = () => {
         }}
         langCode={langCode}
         renderCustomStats={renderCustomStats}
+        renderTopLeftUI={() => (
+          <a
+            className="solvey-home"
+            href={SOLVEY_URL}
+            aria-label="Solvey, start page"
+          >
+            {SolveyLogo}
+            <span>solvey.</span>
+          </a>
+        )}
         detectScroll={false}
         handleKeyboardGlobally={true}
         autoFocus={true}

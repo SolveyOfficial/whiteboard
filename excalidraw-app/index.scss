@@ -40,6 +40,33 @@
     height: 1rem;
   }
 
+  // The way back to the website, beside the menu
+  .solvey-home {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: var(--lg-button-size);
+    padding: 0 0.5rem;
+    border-radius: var(--border-radius-lg);
+    color: var(--color-on-surface);
+    font-family: var(--ui-font);
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    text-decoration: none;
+    pointer-events: all;
+
+    .solvey-logo {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+    }
+  }
+
   .solvey-wordmark {
     display: flex;
     align-items: center;
