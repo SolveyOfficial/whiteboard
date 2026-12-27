@@ -1,4 +1,4 @@
-export const SOLVEY_URL = "https://solvey.in";
+export const SOLVEY_URL = "https://solvey.in/";
 export const TOOLS_URL = "https://solvey.in/tools/";
 export const SOURCE_URL = "https://github.com/SolveyOfficial/whiteboard";
 export const ISSUES_URL = `${SOURCE_URL}/issues`;
